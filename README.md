@@ -43,12 +43,6 @@ Currently, I'm focused on developing my own iOS applications and growing my skil
 </p>
 
 ---
-<p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=gzmgzde&hide_border=true&border_radius=10&background=0d1117&ring=65E4CF&fire=58A6FF&currStreakLabel=65E4CF&sideLabels=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e" />
-</p>
-
-<br>
-
 
 <p align="center">
   <picture>
