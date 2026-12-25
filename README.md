@@ -41,7 +41,6 @@ Currently, I'm focused on developing my own iOS applications and growing my skil
   <img src="https://skillicons.dev/icons?i=swift,apple,java,python,js,flutter,django,vscode,git,github&theme=dark" />
 </p>
 
----
 
 <p align="center">
   <picture>
@@ -56,8 +55,6 @@ Currently, I'm focused on developing my own iOS applications and growing my skil
 </p>
 
 
----
-
 ## 📫 Connect With Me
 
 <p>
@@ -66,7 +63,6 @@ Currently, I'm focused on developing my own iOS applications and growing my skil
   </a>
 </p>
 
----
 
 ## 👀 Visitors
 
