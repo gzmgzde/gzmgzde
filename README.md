@@ -34,7 +34,6 @@ Currently, I'm focused on developing my own iOS applications and growing my skil
 - **Mobile Experiences** — Building intuitive, accessible and user-friendly applications.
 - **Exploring New Ideas** — Experimenting with AI, AR and creative ways to bring technology into everyday life.
 
----
 
 ## 🧰 Tech Stack
 
